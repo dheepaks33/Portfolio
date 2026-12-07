@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-11-30T13:08:48.320Z",
+  "syncedAt": "2026-12-07T12:52:17.104Z",
   "status": {
     "profile": {
       "ok": true,
-      "at": "2026-11-30T13:08:48.320Z"
+      "at": "2026-12-07T12:52:17.104Z"
     },
     "repos": {
       "ok": true,
-      "at": "2026-11-30T13:08:48.320Z"
+      "at": "2026-12-07T12:52:17.104Z"
     },
     "contributions": {
       "ok": true,
-      "at": "2026-11-30T13:08:48.320Z"
+      "at": "2026-12-07T12:52:17.104Z"
     },
     "leetcode": {
       "ok": true,
-      "at": "2026-11-30T13:08:48.320Z"
+      "at": "2026-12-07T12:52:17.104Z"
     }
   },
   "profile": {
@@ -47,7 +47,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2024-07-04T18:48:47Z",
-      "pushedAt": "2026-11-23T11:58:37Z"
+      "pushedAt": "2026-11-30T13:08:51Z"
     },
     {
       "name": "mmm-cpu",
@@ -274,34 +274,6 @@
   "contributions": {
     "total": 10,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0
-      },
       {
         "date": "2025-12-07",
         "count": 0
@@ -1737,6 +1709,34 @@
       {
         "date": "2026-11-30",
         "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      },
+      {
+        "date": "2026-12-02",
+        "count": 0
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
+      },
+      {
+        "date": "2026-12-04",
+        "count": 0
+      },
+      {
+        "date": "2026-12-05",
+        "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "count": 0
       }
     ]
   },
@@ -1745,20 +1745,20 @@
     "url": "https://leetcode.com/u/dheepaks33/",
     "solved": {
       "all": 572,
-      "easy": 250,
-      "medium": 287,
+      "easy": 249,
+      "medium": 288,
       "hard": 35
     },
     "totals": {
-      "all": 4128,
+      "all": 4137,
       "easy": 979,
-      "medium": 2154,
-      "hard": 995
+      "medium": 2160,
+      "hard": 998
     },
     "contest": {
       "rating": 1564,
       "attended": 17,
-      "topPercentage": 30.23
+      "topPercentage": 30.24
     }
   }
 }
