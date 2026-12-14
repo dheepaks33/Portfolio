@@ -1,21 +1,21 @@
 {
-  "syncedAt": "2026-12-07T12:52:17.104Z",
+  "syncedAt": "2026-12-14T18:45:28.267Z",
   "status": {
     "profile": {
       "ok": true,
-      "at": "2026-12-07T12:52:17.104Z"
+      "at": "2026-12-14T18:45:28.267Z"
     },
     "repos": {
       "ok": true,
-      "at": "2026-12-07T12:52:17.104Z"
+      "at": "2026-12-14T18:45:28.267Z"
     },
     "contributions": {
       "ok": true,
-      "at": "2026-12-07T12:52:17.104Z"
+      "at": "2026-12-14T18:45:28.267Z"
     },
     "leetcode": {
       "ok": true,
-      "at": "2026-12-07T12:52:17.104Z"
+      "at": "2026-12-14T18:45:28.267Z"
     }
   },
   "profile": {
@@ -24,10 +24,30 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/145792285?v=4",
     "url": "https://github.com/dheepaks33",
     "followers": 8,
-    "publicRepos": 13,
+    "publicRepos": 14,
     "createdAt": "2023-09-22T16:10:37Z"
   },
   "repos": [
+    {
+      "name": "fosite",
+      "url": "https://github.com/dheepaks33/fosite",
+      "description": "Extensible security first OAuth 2.0 and OpenID Connect SDK for Go.",
+      "excerpt": "[](https://travis-ci.org/ory/fosite?branch=master) [](https://coveralls.io/github/ory/fosite?branch=master) [](https://goreportcard.com/report/ory/fosite)",
+      "homepage": "https://www.ory.com/?utm_source=github&utm_medium=banner&utm_campaign=fosite",
+      "language": null,
+      "languages": {
+        "Go": 1160404,
+        "Shell": 4262,
+        "Makefile": 1056
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "createdAt": "2026-12-11T16:01:28Z",
+      "pushedAt": "2026-12-14T16:53:53Z"
+    },
     {
       "name": "Portfolio",
       "url": "https://github.com/dheepaks33/Portfolio",
@@ -47,7 +67,7 @@
       "fork": false,
       "archived": false,
       "createdAt": "2024-07-04T18:48:47Z",
-      "pushedAt": "2026-11-30T13:08:51Z"
+      "pushedAt": "2026-12-07T12:52:21Z"
     },
     {
       "name": "mmm-cpu",
@@ -272,36 +292,8 @@
     }
   ],
   "contributions": {
-    "total": 10,
+    "total": 11,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0
@@ -1737,6 +1729,34 @@
       {
         "date": "2026-12-07",
         "count": 0
+      },
+      {
+        "date": "2026-12-08",
+        "count": 0
+      },
+      {
+        "date": "2026-12-09",
+        "count": 0
+      },
+      {
+        "date": "2026-12-10",
+        "count": 0
+      },
+      {
+        "date": "2026-12-11",
+        "count": 1
+      },
+      {
+        "date": "2026-12-12",
+        "count": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "count": 0
       }
     ]
   },
@@ -1750,15 +1770,15 @@
       "hard": 35
     },
     "totals": {
-      "all": 4137,
-      "easy": 979,
-      "medium": 2160,
-      "hard": 998
+      "all": 4142,
+      "easy": 980,
+      "medium": 2162,
+      "hard": 1000
     },
     "contest": {
       "rating": 1564,
       "attended": 17,
-      "topPercentage": 30.24
+      "topPercentage": 30.26
     }
   }
 }
